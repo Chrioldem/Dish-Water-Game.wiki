@@ -10,6 +10,7 @@ Melee based class - Cleaner melee fighter
 Melee based class that is equipped with 
 
 -Random class ideas -
+
 Magic bubble caster
 
 =Page In Progress=
