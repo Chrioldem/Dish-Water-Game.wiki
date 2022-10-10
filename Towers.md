@@ -3,4 +3,4 @@ Towers
  * Bubble cannon
 
 Traps
- * 
+ * soapy water
