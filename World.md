@@ -1,5 +1,14 @@
 The world of "Working title" is set in a world where a hidden society lives. In a custom sink that has a unique drying area, lives a society of bubble people(think water genasi from dnd/elf like/blue). Now normally this society lives a pretty uneventful life, pretty peaceful. They occasionally have to deal with run off water from the clean dishes but nothing too bothersome. The hands clean the dishes pretty well so they hardly ever have to deal with left on food. And in the rare events that this does happen, the cleaners do a pretty good job of handling those. 
 
-This was all till the day. 
+This was all till the day. Seeing the hands in the sky, wasn't too big of an event, it was quite normal actually. But this day was different, there was a flash, sparks, no one could quite tell you for sure what happened. But we know what came next changed everything for us. The hands dropped the silverware. Like meteors from the sky, rained destruction on our peaceful society. Now we already know how fragile our infrastructure is, we've made some crazy advancements but they're still just bubbles. Everything crumbled, where things landed, landscape changed instantly. And this was only the beginning...
+
+There were always stories, of a special group of cleaners. The Sudz(working title), you'd hear of their missions, they were sent for "tough spots" or so we were told. But there were always rumors/whispers of something far worse. Rumors of the Sudz fighting something, an occasional member getting injured, but how? it was just dirty spots. The truth was far more frightening. When we gazed into the ruins created by fallen dishes, we noticed something strange. The spots were converging, almost swarming in a way, couldn't quite make it out until it was already finished growing. What formed from the mass was the most grotesque monsters we've ever seen.  
+
+They formed from the spots of left on food, and the result was chaos. Our world changed forever from that day.
+
+------
+So the world is set in the aftermath of that event.
+Custom drying area that is flooding from the water being left on in the sink, and is draining into the drying rack area. The world is partially flooding, there are piles of scattered silverware infested with monsters throughout the world, spots that have turned into a cesspool of bad spots that form into bigger/tougher bosses. The main remaining society has managed to make it to the upper areas of where the drain is and barricaded there in a sense. And is split on where to go from there. Some want to bunker up and protect the drain from stuck on food flowing thought the world towards the drain. Others want to stop the water or send the sudz out to deal with the bigger threats before they become an issue, etc.
+
 
 -Super In Progress-
