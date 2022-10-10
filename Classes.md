@@ -1,3 +1,5 @@
+Classes would be the Sudz personnel in this story. Specialized units from the cleaners that deal with the "tough spots"(enemies that form from piles of stuck on food).
+
 -In Development-
 
 Ranged based class - Power Washer(working title)
