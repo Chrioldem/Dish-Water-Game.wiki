@@ -1,13 +1,6 @@
-- In Dev -
+Towers
+ * Water Jet
+ * Bubble cannon
 
---Towers--
-* Water jet cannon
-* Bubble cannon
-
-
-- Random thoughts-
-
-
-
-=Page in Progress=
-
+Traps
+ * 
