@@ -9,6 +9,7 @@ Ranged based shooter that has swappable weapons consisting of a submachine gun t
 Melee based class - Cleaner melee fighter
 Melee based class that is equipped with 
 
+
 -Random class ideas -
 
 Magic bubble caster
