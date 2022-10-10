@@ -7,7 +7,8 @@ Ranged based class - Bubble healer(working title)
 Ranged based shooter that has swappable weapons consisting of a submachine gun that shoots bubbles that damage or heal on contact and a rpg that shoots a pressurized water projectile 
 
 Melee based class - Cleaner melee fighter
-Melee based class that is equipped with 
+Melee based class that uses combo system
+-random thought- If char uses a (rag) weapon, when they right click or zoom, it stretches it out and allows the player to snap the rag for a medium range weapon.
 
 
 -Random class ideas -
