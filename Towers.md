@@ -1,9 +1,8 @@
 - In Dev -
 
 --Towers--
-
-Water jet cannon;
-Bubble cannon;
+* Water jet cannon
+* Bubble cannon
 
 
 - Random thoughts-
