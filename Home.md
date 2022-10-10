@@ -1,3 +1,3 @@
 Welcome to the Dish-Water-Game wiki!
 
-# _**NEWS**_
+# _NEWS_
