@@ -8,7 +8,7 @@ They formed from the spots of left on food, and the result was chaos. Our world 
 
 ------
 ---Side summary--- So the world is set in the aftermath of that event.
-Custom drying area that is flooding from the water being left on in the sink, and is draining into the drying rack area. The world is partially flooding, there are piles of scattered silverware infested with monsters throughout the world, spots that have turned into a cesspool of bad spots that form into bigger/tougher bosses. The main remaining society has managed to make it to the upper areas of where the drain is and barricaded there in a sense. And is split on where to go from there. Some want to bunker up and protect the drain from stuck on food flowing thought the world towards the drain. Others want to stop the water or send the sudz out to deal with the bigger threats before they become an issue, etc.---
+Custom drying area that is flooding from the water being left on in the sink, and is draining into the drying rack area. The world is partially flooding, there are piles of scattered silverware infested with monsters throughout the world, spots that have turned into a cesspool of bad spots that form into bigger/tougher bosses. The main remaining society has managed to make it to the upper areas above where the drain is and barricaded there in a sense. And is split on where to go from there. Some want to bunker up and protect the drain from stuck on food flowing thought the world towards the drain. Others want to stop the water or send the sudz out to deal with the bigger threats before they become an issue, etc.---
 
 
 -Super In Progress-
